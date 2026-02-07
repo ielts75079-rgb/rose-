@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Propose Day Moume</title>
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(#ffdde1, #ee9ca7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #b30059;
+}
+
+.scene {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.emoji {
+    position: absolute;
+    font-size: 60px;
+    opacity: 0;
+    transition: all 1s ease;
+}
+
+#boyStand { right: 20px; bottom: 0; }
+#girl { left: 20px; bottom: 0; }
+#boyKnee { right: 120px; bottom: 0; }
+#rose {
+    top: 80px;
+    left: 140px;
+    font-size: 10px;
+}
+
+#touch {
+    margin-top: 30px;
+    font-size: 18px;
+    color: #444;
+    cursor: pointer;
+}
+
+.stamp {
+    margin-top: 20px;
+    font-size: 16px;
+    background: #fff;
+    padding: 16px 20px;
+    border-radius: 20px;
+    color: #b30059;
+    opacity: 0;
+    transform: scale(0);
+    transition: all 0.8s ease;
+    max-width: 300px;
+    line-height: 1.5;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Propose Day Moume 💖</h1>
+
+<div class="scene">
+    <div id="boyStand" class="emoji">🧍‍♂️</div>
+    <div id="girl" class="emoji">🧍‍♀️</div>
+    <div id="boyKnee" class="emoji">🧎‍♂️</div>
+    <div id="rose" class="emoji">🌹</div>
+</div>
+
+<div id="stamp" class="stamp">
+I don’t believe in perfect moments,<br>
+I believe in real feelings.<br><br>
+
+Moume, you came into my life quietly,<br>
+and somehow became the loudest part of my heart.<br><br>
+
+This rose isn’t a question,<br>
+it’s a promise. 🌹
+</div>
+
+<div id="touch">✨ Touch Me ✨</div>
+
+<script>
+let started = false;
+
+document.getElementById("touch").onclick = () => {
+    if (started) return;
+    started = true;
+
+    const boyStand = document.getElementById("boyStand");
+    const girl = document.getElementById("girl");
+    const boyKnee = document.getElementById("boyKnee");
+    const rose = document.getElementById("rose");
+    const stamp = document.getElementById("stamp");
+
+    boyStand.style.opacity = 1;
+
+    setTimeout(() => {
+        girl.style.opacity = 1;
+    }, 1000);
+
+    setTimeout(() => {
+        boyStand.style.left = "110px";
+    }, 2000);
+
+    setTimeout(() => {
+        boyStand.style.opacity = 0;
+        boyKnee.style.opacity = 1;
+    }, 3000);
+
+    setTimeout(() => {
+        rose.style.opacity = 1;
+        rose.style.top = "10px";
+    }, 5000);
+
+    setTimeout(() => {
+        stamp.style.opacity = 1;
+        stamp.style.transform = "scale(1)";
+    }, 6000);
+};
+</script>
+
+</body>
+</html>
